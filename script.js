@@ -1,8 +1,8 @@
 var uwin = new Audio("sounds/shift.mp3");
 
 function winner(){
-  uwin.play()
-  home()
+  uwin.play();
+  home();
 }
 
 function home() {
