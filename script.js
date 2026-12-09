@@ -1,15 +1,9 @@
 var uwin = new Audio("sounds/shift.mp3");
 
-window.addEventListener("load", function () {
-  uwin.play().catch(function (error) {
-    console.log("Shift audio error:", error);
-  });
-
-  uwin.addEventListener("ended", function () {
-    console.log("Shift finished!");
-    home();
-  });
-});
+function winner(){
+  uwin.play()
+  home()
+}
 
 function home() {
   console.log("Home function started!");
