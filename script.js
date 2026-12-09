@@ -4,14 +4,14 @@ window.addEventListener("load", function () {
   uwin.play().catch(function (error) {
     console.log("Shift audio error:", error);
   });
+
   uwin.addEventListener("ended", function () {
     console.log("Shift finished!");
     home();
   });
 });
 
-function home() {.
-  "]";
+function home() {
   console.log("Home function started!");
 
   document.body.innerHTML = `
